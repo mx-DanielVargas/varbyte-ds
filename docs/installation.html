@@ -4,7 +4,7 @@
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Installation — VarByte DS</title>
   <link rel="stylesheet" href="docs.css">
-  <script type="module" src="../src/index.js"></script>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/varbyte-ds/dist/varbyte-ds.min.js"></script>
 </head>
 <body>
 <div class="layout">
@@ -20,21 +20,21 @@
 
     <h2>All Components</h2>
     <p>Import everything with a single script tag:</p>
-    <div class="code-block"><pre>&lt;script type="module" src="./src/index.js"&gt;&lt;/script&gt;</pre></div>
+    <div class="code-block"><pre>&lt;script type="module" src="https://cdn.jsdelivr.net/npm/varbyte-ds/dist/varbyte-ds.min.js"&gt;&lt;/script&gt;</pre></div>
 
     <h2>Individual Components</h2>
     <p>Each component auto-injects the theme. Import only what you need:</p>
     <div class="code-block"><pre>&lt;!-- Just button and card --&gt;
-&lt;script type="module" src="./src/components/button.js"&gt;&lt;/script&gt;
-&lt;script type="module" src="./src/components/card.js"&gt;&lt;/script&gt;</pre></div>
+&lt;script type="module" src="https://cdn.jsdelivr.net/npm/varbyte-ds/dist/components/button.js"&gt;&lt;/script&gt;
+&lt;script type="module" src="https://cdn.jsdelivr.net/npm/varbyte-ds/dist/components/card.js"&gt;&lt;/script&gt;</pre></div>
 
     <h2>From JavaScript</h2>
     <div class="code-block"><pre>// All components
-import './src/index.js';
+import 'varbyte-ds';
 
 // Or individual
-import './src/components/button.js';
-import './src/components/dialog.js';</pre></div>
+import 'varbyte-ds/components/button.js';
+import 'varbyte-ds/components/dialog.js';</pre></div>
 
     <h2>Requirements</h2>
     <p>VarByte DS uses native ES modules and Custom Elements v1. It works in all modern browsers (Chrome, Firefox, Safari, Edge). No polyfills needed.</p>

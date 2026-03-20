@@ -1,4 +1,20 @@
-:root { --doc-sidebar: 16rem; --doc-max: 52rem; }
+:root {
+  --doc-sidebar: 16rem; --doc-max: 52rem;
+  /* Fallbacks until theme.js loads */
+  --vb-background: #fff; --vb-foreground: #0a0a0a; --vb-border: #e5e5e5;
+  --vb-muted: #f5f5f5; --vb-muted-foreground: #737373; --vb-accent: #f5f5f5;
+  --vb-primary: #171717; --vb-primary-foreground: #fafafa;
+  --vb-radius-sm: 0.25rem; --vb-radius-md: 0.375rem; --vb-radius-lg: 0.5rem;
+  --vb-ring: #171717; --vb-input: #e5e5e5; --vb-shadow-sm: 0 1px 2px rgba(0,0,0,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    --vb-background: #0a0a0a; --vb-foreground: #fafafa; --vb-border: #262626;
+    --vb-muted: #171717; --vb-muted-foreground: #a3a3a3; --vb-accent: #262626;
+    --vb-primary: #fafafa; --vb-primary-foreground: #0a0a0a;
+    --vb-ring: #d4d4d4; --vb-input: #262626; --vb-shadow-sm: 0 1px 2px rgba(0,0,0,.3);
+  }
+}
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; }
 h1, h2, h3, h4, h5, h6, p, ol, ul, figure, blockquote, pre, body { padding: 0; }
