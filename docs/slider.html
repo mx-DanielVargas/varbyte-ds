@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slider — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Slider</h1>
+    <p class="subtitle">Select a numeric value within a range.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/slider.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <div style="width:100%;max-width:20rem;display:flex;flex-direction:column;gap:1.5rem">
+        <vb-slider value="40"></vb-slider>
+        <vb-slider value="50" min="0" max="200" step="10"></vb-slider>
+        <vb-slider disabled value="30"></vb-slider>
+      </div>
+    </div>
+    <div class="code-block"><pre>&lt;vb-slider value="40"&gt;&lt;/vb-slider&gt;
+&lt;vb-slider value="50" min="0" max="200" step="10"&gt;&lt;/vb-slider&gt;
+&lt;vb-slider disabled value="30"&gt;&lt;/vb-slider&gt;</pre></div>
+    <h2>Attributes</h2>
+    <table class="props-table"><thead><tr><th>Attribute</th><th>Default</th><th>Description</th></tr></thead><tbody>
+      <tr><td><code>value</code></td><td><code>0</code></td><td>Current value</td></tr>
+      <tr><td><code>min</code></td><td><code>0</code></td><td>Minimum value</td></tr>
+      <tr><td><code>max</code></td><td><code>100</code></td><td>Maximum value</td></tr>
+      <tr><td><code>step</code></td><td><code>1</code></td><td>Step increment</td></tr>
+      <tr><td><code>disabled</code></td><td>—</td><td>Disable interaction</td></tr>
+    </tbody></table>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

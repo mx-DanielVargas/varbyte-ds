@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Separator — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Separator</h1>
+    <p class="subtitle">Visual divider between content.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/separator.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <div style="width:100%;max-width:20rem">
+        <p style="margin-bottom:0.75rem">Content above</p>
+        <vb-separator></vb-separator>
+        <p style="margin-top:0.75rem">Content below</p>
+      </div>
+      <div style="display:flex;align-items:center;gap:0.75rem;height:2rem;margin-top:1rem">
+        <span>Left</span>
+        <vb-separator orientation="vertical" style="height:100%"></vb-separator>
+        <span>Right</span>
+      </div>
+    </div>
+    <div class="code-block"><pre>&lt;vb-separator&gt;&lt;/vb-separator&gt;
+&lt;vb-separator orientation="vertical" style="height:2rem"&gt;&lt;/vb-separator&gt;</pre></div>
+    <h2>Attributes</h2>
+    <table class="props-table"><thead><tr><th>Attribute</th><th>Values</th></tr></thead><tbody>
+      <tr><td><code>orientation</code></td><td><code>horizontal</code> | <code>vertical</code></td></tr>
+    </tbody></table>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

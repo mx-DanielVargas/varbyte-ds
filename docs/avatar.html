@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avatar — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Avatar</h1>
+    <p class="subtitle">Display user profile images with fallback.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/avatar.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <div style="display:flex;gap:1rem;align-items:center">
+        <vb-avatar>
+          <vb-avatar-image src="https://i.pravatar.cc/80?img=1" alt="User"></vb-avatar-image>
+          <vb-avatar-fallback>JD</vb-avatar-fallback>
+        </vb-avatar>
+        <vb-avatar>
+          <vb-avatar-image src="https://broken.link/nope.jpg" alt="User"></vb-avatar-image>
+          <vb-avatar-fallback>AB</vb-avatar-fallback>
+        </vb-avatar>
+        <vb-avatar size="sm"><vb-avatar-fallback>SM</vb-avatar-fallback></vb-avatar>
+        <vb-avatar size="lg"><vb-avatar-fallback>LG</vb-avatar-fallback></vb-avatar>
+      </div>
+    </div>
+    <div class="code-block"><pre>&lt;vb-avatar&gt;
+  &lt;vb-avatar-image src="photo.jpg" alt="User"&gt;&lt;/vb-avatar-image&gt;
+  &lt;vb-avatar-fallback&gt;JD&lt;/vb-avatar-fallback&gt;
+&lt;/vb-avatar&gt;
+
+&lt;vb-avatar size="lg"&gt;
+  &lt;vb-avatar-fallback&gt;AB&lt;/vb-avatar-fallback&gt;
+&lt;/vb-avatar&gt;</pre></div>
+    <h2>Attributes</h2>
+    <table class="props-table"><thead><tr><th>Attribute</th><th>Values</th></tr></thead><tbody>
+      <tr><td><code>size</code> (on vb-avatar)</td><td><code>sm</code> | <code>default</code> | <code>lg</code></td></tr>
+      <tr><td><code>src</code> (on vb-avatar-image)</td><td>Image URL</td></tr>
+      <tr><td><code>alt</code> (on vb-avatar-image)</td><td>Alt text</td></tr>
+    </tbody></table>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

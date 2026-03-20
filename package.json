@@ -1,0 +1,59 @@
+{
+  "name": "varbyte-ds",
+  "version": "0.1.0",
+  "description": "Native Web Components design system — zero dependencies, no build step. 29 components with dark mode, form association, and CSS custom properties.",
+  "type": "module",
+  "main": "dist/varbyte-ds.min.js",
+  "module": "dist/varbyte-ds.min.js",
+  "exports": {
+    ".": {
+      "import": "./dist/varbyte-ds.min.js",
+      "default": "./dist/varbyte-ds.min.js"
+    },
+    "./components/*": {
+      "import": "./dist/components/*",
+      "default": "./dist/components/*"
+    },
+    "./theme": {
+      "import": "./dist/theme.min.js",
+      "default": "./dist/theme.min.js"
+    },
+    "./src/*": "./src/*"
+  },
+  "files": [
+    "src",
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "sideEffects": true,
+  "scripts": {
+    "build": "node build.js",
+    "prepublishOnly": "node build.js"
+  },
+  "keywords": [
+    "web-components",
+    "custom-elements",
+    "design-system",
+    "shadow-dom",
+    "ui-components",
+    "no-framework",
+    "zero-dependencies",
+    "dark-mode",
+    "css-custom-properties",
+    "form-associated"
+  ],
+  "author": "Daniel Vargas",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mx-DanielVargas/varbyte-ds.git"
+  },
+  "homepage": "https://github.com/mx-DanielVargas/varbyte-ds#readme",
+  "bugs": {
+    "url": "https://github.com/mx-DanielVargas/varbyte-ds/issues"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.1"
+  }
+}

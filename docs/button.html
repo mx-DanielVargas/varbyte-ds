@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Button — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+
+    <h1>Button</h1>
+    <p class="subtitle">Trigger actions and events.</p>
+
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/button.js"&gt;&lt;/script&gt;</pre></div>
+
+    <h2>Preview</h2>
+    <div class="preview">
+      <vb-button>Default</vb-button>
+      <vb-button variant="secondary">Secondary</vb-button>
+      <vb-button variant="outline">Outline</vb-button>
+      <vb-button variant="ghost">Ghost</vb-button>
+      <vb-button variant="destructive">Destructive</vb-button>
+      <vb-button variant="link">Link</vb-button>
+      <vb-button size="sm">Small</vb-button>
+      <vb-button size="lg">Large</vb-button>
+      <vb-button disabled>Disabled</vb-button>
+    </div>
+    <div class="code-block"><pre>&lt;vb-button&gt;Default&lt;/vb-button&gt;
+&lt;vb-button variant="secondary"&gt;Secondary&lt;/vb-button&gt;
+&lt;vb-button variant="outline"&gt;Outline&lt;/vb-button&gt;
+&lt;vb-button variant="ghost"&gt;Ghost&lt;/vb-button&gt;
+&lt;vb-button variant="destructive"&gt;Destructive&lt;/vb-button&gt;
+&lt;vb-button variant="link"&gt;Link&lt;/vb-button&gt;
+&lt;vb-button size="sm"&gt;Small&lt;/vb-button&gt;
+&lt;vb-button size="lg"&gt;Large&lt;/vb-button&gt;
+&lt;vb-button disabled&gt;Disabled&lt;/vb-button&gt;</pre></div>
+
+    <h2>Attributes</h2>
+    <table class="props-table">
+      <thead><tr><th>Attribute</th><th>Values</th><th>Default</th></tr></thead>
+      <tbody>
+        <tr><td><code>variant</code></td><td><code>default</code> <code>secondary</code> <code>outline</code> <code>ghost</code> <code>destructive</code> <code>link</code></td><td><code>default</code></td></tr>
+        <tr><td><code>size</code></td><td><code>sm</code> <code>default</code> <code>lg</code> <code>icon</code></td><td><code>default</code></td></tr>
+        <tr><td><code>disabled</code></td><td>boolean</td><td>—</td></tr>
+      </tbody>
+    </table>
+
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

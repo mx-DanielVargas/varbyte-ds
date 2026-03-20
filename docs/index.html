@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VarByte DS — Web Components Design System</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions">
+      <vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button>
+    </div>
+
+    <h1>VarByte DS</h1>
+    <p class="subtitle">A native Web Components design system. No frameworks, no build step, no dependencies.</p>
+
+    <h2>What is VarByte DS?</h2>
+    <p>VarByte DS is a collection of 29 UI components built as native Custom Elements with Shadow DOM. Just include the JavaScript files and use the components in any HTML page — no React, no Vue, no Angular required.</p>
+    <p>Based on <a href="https://github.com/michael-andreuzza/bearnie" style="color:var(--vb-foreground)">Bearnie UI</a>, ported from Astro/Tailwind to pure Web Components.</p>
+
+    <h2>Features</h2>
+    <div class="preview-col" style="display:flex;flex-direction:column;gap:0.75rem;padding:1.5rem 0">
+      <div style="display:flex;align-items:center;gap:0.75rem"><vb-badge>29</vb-badge> <span>Ready-to-use components</span></div>
+      <div style="display:flex;align-items:center;gap:0.75rem"><vb-badge variant="secondary">🌗</vb-badge> <span>Dark mode — automatic or manual toggle</span></div>
+      <div style="display:flex;align-items:center;gap:0.75rem"><vb-badge variant="secondary">🎨</vb-badge> <span>Fully customizable with CSS variables</span></div>
+      <div style="display:flex;align-items:center;gap:0.75rem"><vb-badge variant="secondary">📦</vb-badge> <span>Zero dependencies — pure ES modules</span></div>
+      <div style="display:flex;align-items:center;gap:0.75rem"><vb-badge variant="secondary">🧱</vb-badge> <span>Tree-shakeable — import only what you need</span></div>
+    </div>
+
+    <h2>Quick Example</h2>
+    <div class="preview">
+      <vb-card style="max-width:24rem;width:100%">
+        <vb-card-header>
+          <vb-card-title>Welcome</vb-card-title>
+          <vb-card-description>Get started with VarByte DS in seconds.</vb-card-description>
+        </vb-card-header>
+        <vb-card-content>
+          <vb-input placeholder="Your email"></vb-input>
+        </vb-card-content>
+        <vb-card-footer>
+          <vb-button>Subscribe</vb-button>
+          <vb-button variant="outline">Learn more</vb-button>
+        </vb-card-footer>
+      </vb-card>
+    </div>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/index.js"&gt;&lt;/script&gt;
+
+&lt;vb-card&gt;
+  &lt;vb-card-header&gt;
+    &lt;vb-card-title&gt;Welcome&lt;/vb-card-title&gt;
+    &lt;vb-card-description&gt;Get started in seconds.&lt;/vb-card-description&gt;
+  &lt;/vb-card-header&gt;
+  &lt;vb-card-content&gt;
+    &lt;vb-input placeholder="Your email"&gt;&lt;/vb-input&gt;
+  &lt;/vb-card-content&gt;
+  &lt;vb-card-footer&gt;
+    &lt;vb-button&gt;Subscribe&lt;/vb-button&gt;
+    &lt;vb-button variant="outline"&gt;Learn more&lt;/vb-button&gt;
+  &lt;/vb-card-footer&gt;
+&lt;/vb-card&gt;</pre></div>
+
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

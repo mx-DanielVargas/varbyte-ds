@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accordion — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Accordion</h1>
+    <p class="subtitle">Collapsible content sections.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/accordion.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <vb-accordion style="width:100%;max-width:28rem">
+        <vb-accordion-item>
+          <vb-accordion-trigger>Is it accessible?</vb-accordion-trigger>
+          <vb-accordion-content>Yes. It follows WAI-ARIA accordion patterns.</vb-accordion-content>
+        </vb-accordion-item>
+        <vb-accordion-item>
+          <vb-accordion-trigger>Is it styled?</vb-accordion-trigger>
+          <vb-accordion-content>Yes. It uses CSS custom properties from the theme.</vb-accordion-content>
+        </vb-accordion-item>
+        <vb-accordion-item>
+          <vb-accordion-trigger>Is it animated?</vb-accordion-trigger>
+          <vb-accordion-content>Yes. Content expands and collapses smoothly.</vb-accordion-content>
+        </vb-accordion-item>
+      </vb-accordion>
+    </div>
+    <div class="code-block"><pre>&lt;vb-accordion&gt;
+  &lt;vb-accordion-item&gt;
+    &lt;vb-accordion-trigger&gt;Is it accessible?&lt;/vb-accordion-trigger&gt;
+    &lt;vb-accordion-content&gt;Yes. It follows WAI-ARIA patterns.&lt;/vb-accordion-content&gt;
+  &lt;/vb-accordion-item&gt;
+  &lt;vb-accordion-item&gt;
+    &lt;vb-accordion-trigger&gt;Is it styled?&lt;/vb-accordion-trigger&gt;
+    &lt;vb-accordion-content&gt;Yes. CSS custom properties.&lt;/vb-accordion-content&gt;
+  &lt;/vb-accordion-item&gt;
+&lt;/vb-accordion&gt;</pre></div>
+    <h2>Elements</h2>
+    <table class="props-table"><thead><tr><th>Element</th><th>Description</th></tr></thead><tbody>
+      <tr><td><code>vb-accordion</code></td><td>Container</td></tr>
+      <tr><td><code>vb-accordion-item</code></td><td>Single collapsible section</td></tr>
+      <tr><td><code>vb-accordion-trigger</code></td><td>Clickable header</td></tr>
+      <tr><td><code>vb-accordion-content</code></td><td>Collapsible content</td></tr>
+    </tbody></table>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radio Group — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Radio Group</h1>
+    <p class="subtitle">Select one option from a group.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/radio.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <vb-radio-group name="plan" value="comfort">
+        <vb-radio-item value="economy">Economy</vb-radio-item>
+        <vb-radio-item value="comfort">Comfort</vb-radio-item>
+        <vb-radio-item value="business">Business</vb-radio-item>
+        <vb-radio-item value="first" disabled>First Class</vb-radio-item>
+      </vb-radio-group>
+      <vb-separator style="margin:1rem 0"></vb-separator>
+      <p style="margin:0;font-size:0.875rem;color:var(--vb-muted-foreground)">Horizontal:</p>
+      <vb-radio-group name="size" value="md" orientation="horizontal">
+        <vb-radio-item value="sm">Small</vb-radio-item>
+        <vb-radio-item value="md">Medium</vb-radio-item>
+        <vb-radio-item value="lg">Large</vb-radio-item>
+      </vb-radio-group>
+    </div>
+    <div class="code-block"><pre>&lt;vb-radio-group name="plan" value="comfort"&gt;
+  &lt;vb-radio-item value="economy"&gt;Economy&lt;/vb-radio-item&gt;
+  &lt;vb-radio-item value="comfort"&gt;Comfort&lt;/vb-radio-item&gt;
+  &lt;vb-radio-item value="business"&gt;Business&lt;/vb-radio-item&gt;
+&lt;/vb-radio-group&gt;
+
+&lt;!-- Horizontal --&gt;
+&lt;vb-radio-group orientation="horizontal"&gt;
+  &lt;vb-radio-item value="sm"&gt;Small&lt;/vb-radio-item&gt;
+  &lt;vb-radio-item value="md"&gt;Medium&lt;/vb-radio-item&gt;
+&lt;/vb-radio-group&gt;</pre></div>
+    <h2>Attributes</h2>
+    <table class="props-table"><thead><tr><th>Attribute</th><th>Values</th></tr></thead><tbody>
+      <tr><td><code>name</code></td><td>Form field name</td></tr>
+      <tr><td><code>value</code></td><td>Selected value</td></tr>
+      <tr><td><code>orientation</code></td><td><code>vertical</code> | <code>horizontal</code></td></tr>
+    </tbody></table>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

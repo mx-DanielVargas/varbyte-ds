@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theming — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+
+    <h1>Theming</h1>
+    <p class="subtitle">Customize colors, radius, and shadows with CSS custom properties.</p>
+
+    <h2>How It Works</h2>
+    <p>VarByte DS injects a <code>&lt;style&gt;</code> tag into <code>&lt;head&gt;</code> with all <code>--vb-*</code> CSS variables on <code>:root</code>. Since Shadow DOM inherits custom properties from the document, all components automatically pick up your overrides.</p>
+
+    <h2>Dark Mode</h2>
+    <p>Dark mode works three ways:</p>
+    <div class="code-block"><pre>// 1. Automatic — follows system preference via prefers-color-scheme
+//    (works out of the box, no code needed)
+
+// 2. Manual toggle
+document.documentElement.classList.toggle('dark');
+
+// 3. Force light mode (ignores system preference)
+document.documentElement.classList.add('light');</pre></div>
+
+    <h2>Customizing Colors</h2>
+    <p>Override any variable on <code>:root</code>. Changes apply to all components instantly.</p>
+    <div class="code-block"><pre>&lt;style&gt;
+  :root {
+    --vb-primary: oklch(0.55 0.2 260);
+    --vb-primary-foreground: oklch(0.98 0 0);
+    --vb-radius: 0.25rem;
+  }
+&lt;/style&gt;</pre></div>
+
+    <h2>Available Variables</h2>
+    <table class="props-table">
+      <thead><tr><th>Variable</th><th>Description</th></tr></thead>
+      <tbody>
+        <tr><td><code>--vb-background</code></td><td>Page background</td></tr>
+        <tr><td><code>--vb-foreground</code></td><td>Default text color</td></tr>
+        <tr><td><code>--vb-primary</code></td><td>Primary action color (buttons, links)</td></tr>
+        <tr><td><code>--vb-primary-foreground</code></td><td>Text on primary backgrounds</td></tr>
+        <tr><td><code>--vb-secondary</code></td><td>Secondary backgrounds</td></tr>
+        <tr><td><code>--vb-secondary-foreground</code></td><td>Text on secondary backgrounds</td></tr>
+        <tr><td><code>--vb-muted</code></td><td>Muted/subtle backgrounds</td></tr>
+        <tr><td><code>--vb-muted-foreground</code></td><td>Muted text (descriptions, placeholders)</td></tr>
+        <tr><td><code>--vb-accent</code></td><td>Accent/hover backgrounds</td></tr>
+        <tr><td><code>--vb-accent-foreground</code></td><td>Text on accent backgrounds</td></tr>
+        <tr><td><code>--vb-destructive</code></td><td>Error/danger color</td></tr>
+        <tr><td><code>--vb-border</code></td><td>Border color</td></tr>
+        <tr><td><code>--vb-input</code></td><td>Input border color</td></tr>
+        <tr><td><code>--vb-ring</code></td><td>Focus ring color</td></tr>
+        <tr><td><code>--vb-radius</code></td><td>Base border radius</td></tr>
+        <tr><td><code>--vb-card</code></td><td>Card background</td></tr>
+        <tr><td><code>--vb-popover</code></td><td>Popover/dropdown background</td></tr>
+        <tr><td><code>--vb-shadow-sm/md/lg</code></td><td>Shadow presets</td></tr>
+      </tbody>
+    </table>
+
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

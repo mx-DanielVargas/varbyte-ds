@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Installation — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+
+    <h1>Installation</h1>
+    <p class="subtitle">Add VarByte DS to your project in seconds.</p>
+
+    <h2>Download</h2>
+    <p>Clone or download the repository and include the <code>src/</code> folder in your project.</p>
+    <div class="code-block"><pre>git clone https://github.com/your-user/varbyte-ds.git</pre></div>
+
+    <h2>All Components</h2>
+    <p>Import everything with a single script tag:</p>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/index.js"&gt;&lt;/script&gt;</pre></div>
+
+    <h2>Individual Components</h2>
+    <p>Each component auto-injects the theme. Import only what you need:</p>
+    <div class="code-block"><pre>&lt;!-- Just button and card --&gt;
+&lt;script type="module" src="./src/components/button.js"&gt;&lt;/script&gt;
+&lt;script type="module" src="./src/components/card.js"&gt;&lt;/script&gt;</pre></div>
+
+    <h2>From JavaScript</h2>
+    <div class="code-block"><pre>// All components
+import './src/index.js';
+
+// Or individual
+import './src/components/button.js';
+import './src/components/dialog.js';</pre></div>
+
+    <h2>Requirements</h2>
+    <p>VarByte DS uses native ES modules and Custom Elements v1. It works in all modern browsers (Chrome, Firefox, Safari, Edge). No polyfills needed.</p>
+    <p>No build step, no bundler, no Node.js required. Just a web server that can serve static files.</p>
+
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

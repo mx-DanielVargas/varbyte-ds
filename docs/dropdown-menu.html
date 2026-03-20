@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dropdown Menu — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Dropdown Menu</h1>
+    <p class="subtitle">Contextual menu with keyboard navigation.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/dropdown-menu.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <vb-dropdown-menu>
+        <vb-dropdown-trigger>
+          <vb-button variant="outline">Open Menu</vb-button>
+        </vb-dropdown-trigger>
+        <vb-dropdown-content>
+          <vb-dropdown-label>My Account</vb-dropdown-label>
+          <vb-dropdown-separator></vb-dropdown-separator>
+          <vb-dropdown-item>Profile</vb-dropdown-item>
+          <vb-dropdown-item>Settings</vb-dropdown-item>
+          <vb-dropdown-item>Billing</vb-dropdown-item>
+          <vb-dropdown-separator></vb-dropdown-separator>
+          <vb-dropdown-item destructive>Log out</vb-dropdown-item>
+        </vb-dropdown-content>
+      </vb-dropdown-menu>
+    </div>
+    <div class="code-block"><pre>&lt;vb-dropdown-menu&gt;
+  &lt;vb-dropdown-trigger&gt;
+    &lt;vb-button variant="outline"&gt;Open Menu&lt;/vb-button&gt;
+  &lt;/vb-dropdown-trigger&gt;
+  &lt;vb-dropdown-content&gt;
+    &lt;vb-dropdown-label&gt;My Account&lt;/vb-dropdown-label&gt;
+    &lt;vb-dropdown-separator&gt;&lt;/vb-dropdown-separator&gt;
+    &lt;vb-dropdown-item&gt;Profile&lt;/vb-dropdown-item&gt;
+    &lt;vb-dropdown-item&gt;Settings&lt;/vb-dropdown-item&gt;
+    &lt;vb-dropdown-separator&gt;&lt;/vb-dropdown-separator&gt;
+    &lt;vb-dropdown-item destructive&gt;Log out&lt;/vb-dropdown-item&gt;
+  &lt;/vb-dropdown-content&gt;
+&lt;/vb-dropdown-menu&gt;</pre></div>
+    <h2>Elements</h2>
+    <table class="props-table"><thead><tr><th>Element</th><th>Description</th></tr></thead><tbody>
+      <tr><td><code>vb-dropdown-menu</code></td><td>Container</td></tr>
+      <tr><td><code>vb-dropdown-trigger</code></td><td>Opens menu on click</td></tr>
+      <tr><td><code>vb-dropdown-content</code></td><td>Menu panel. <code>align</code>: <code>start</code> | <code>center</code> | <code>end</code></td></tr>
+      <tr><td><code>vb-dropdown-item</code></td><td>Menu item. Add <code>destructive</code> for danger style.</td></tr>
+      <tr><td><code>vb-dropdown-separator</code></td><td>Visual divider</td></tr>
+      <tr><td><code>vb-dropdown-label</code></td><td>Non-interactive label</td></tr>
+    </tbody></table>
+    <h2>Behavior</h2>
+    <p>Arrow keys navigate items. Escape closes. Animated scale on open/close.</p>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

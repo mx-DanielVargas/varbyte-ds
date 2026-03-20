@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Table — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Table</h1>
+    <p class="subtitle">Styled wrapper for native HTML tables.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/table.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <vb-table style="width:100%;max-width:32rem">
+        <table>
+          <thead><tr><th>Name</th><th>Status</th><th>Role</th></tr></thead>
+          <tbody>
+            <tr><td>Alice</td><td><vb-badge>Active</vb-badge></td><td>Admin</td></tr>
+            <tr><td>Bob</td><td><vb-badge variant="secondary">Inactive</vb-badge></td><td>User</td></tr>
+            <tr><td>Carol</td><td><vb-badge variant="outline">Pending</vb-badge></td><td>Editor</td></tr>
+          </tbody>
+        </table>
+      </vb-table>
+    </div>
+    <div class="code-block"><pre>&lt;vb-table&gt;
+  &lt;table&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Status&lt;/th&gt;&lt;th&gt;Role&lt;/th&gt;&lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;&lt;td&gt;Alice&lt;/td&gt;&lt;td&gt;Admin&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;Bob&lt;/td&gt;&lt;td&gt;User&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+&lt;/vb-table&gt;</pre></div>
+    <h2>Usage</h2>
+    <p>Wrap a native <code>&lt;table&gt;</code> with <code>&lt;vb-table&gt;</code>. Styles are automatically applied to <code>th</code>, <code>td</code>, and <code>tr</code> elements inside. Use standard HTML table markup — no custom elements needed for rows and cells.</p>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

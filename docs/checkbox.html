@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkbox — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Checkbox</h1>
+    <p class="subtitle">Toggle a boolean value.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/checkbox.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <label style="display:flex;align-items:center;gap:0.5rem"><vb-checkbox></vb-checkbox> Accept terms</label>
+      <label style="display:flex;align-items:center;gap:0.5rem"><vb-checkbox checked></vb-checkbox> Checked by default</label>
+      <label style="display:flex;align-items:center;gap:0.5rem"><vb-checkbox disabled></vb-checkbox> Disabled</label>
+    </div>
+    <div class="code-block"><pre>&lt;label style="display:flex;align-items:center;gap:0.5rem"&gt;
+  &lt;vb-checkbox&gt;&lt;/vb-checkbox&gt;
+  Accept terms
+&lt;/label&gt;
+
+&lt;vb-checkbox checked&gt;&lt;/vb-checkbox&gt;
+&lt;vb-checkbox disabled&gt;&lt;/vb-checkbox&gt;</pre></div>
+    <h2>Attributes</h2>
+    <table class="props-table"><thead><tr><th>Attribute</th><th>Description</th></tr></thead><tbody>
+      <tr><td><code>checked</code></td><td>Initial checked state</td></tr>
+      <tr><td><code>disabled</code></td><td>Disable interaction</td></tr>
+    </tbody></table>
+    <h2>Events</h2>
+    <table class="props-table"><thead><tr><th>Event</th><th>Detail</th></tr></thead><tbody>
+      <tr><td><code>change</code></td><td><code>{ checked: boolean }</code></td></tr>
+    </tbody></table>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabs — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Tabs</h1>
+    <p class="subtitle">Organize content into tabbed sections.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/tabs.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <vb-tabs value="tab1" style="width:100%;max-width:28rem">
+        <vb-tabs-list>
+          <vb-tabs-trigger value="tab1">Account</vb-tabs-trigger>
+          <vb-tabs-trigger value="tab2">Password</vb-tabs-trigger>
+          <vb-tabs-trigger value="tab3">Notifications</vb-tabs-trigger>
+        </vb-tabs-list>
+        <vb-tabs-content value="tab1">Manage your account settings and preferences.</vb-tabs-content>
+        <vb-tabs-content value="tab2">Change your password and security settings.</vb-tabs-content>
+        <vb-tabs-content value="tab3">Configure your notification preferences.</vb-tabs-content>
+      </vb-tabs>
+    </div>
+    <div class="code-block"><pre>&lt;vb-tabs value="tab1"&gt;
+  &lt;vb-tabs-list&gt;
+    &lt;vb-tabs-trigger value="tab1"&gt;Account&lt;/vb-tabs-trigger&gt;
+    &lt;vb-tabs-trigger value="tab2"&gt;Password&lt;/vb-tabs-trigger&gt;
+  &lt;/vb-tabs-list&gt;
+  &lt;vb-tabs-content value="tab1"&gt;Account settings.&lt;/vb-tabs-content&gt;
+  &lt;vb-tabs-content value="tab2"&gt;Password settings.&lt;/vb-tabs-content&gt;
+&lt;/vb-tabs&gt;</pre></div>
+
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

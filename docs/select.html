@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Select — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Select</h1>
+    <p class="subtitle">Pick one option from a dropdown list.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/select.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <vb-select placeholder="Select a country" style="max-width:16rem">
+        <option value="mx">Mexico</option>
+        <option value="us">United States</option>
+        <option value="ca">Canada</option>
+        <option value="es">Spain</option>
+      </vb-select>
+    </div>
+    <div class="code-block"><pre>&lt;vb-select placeholder="Select a country"&gt;
+  &lt;option value="mx"&gt;Mexico&lt;/option&gt;
+  &lt;option value="us"&gt;United States&lt;/option&gt;
+  &lt;option value="ca"&gt;Canada&lt;/option&gt;
+&lt;/vb-select&gt;</pre></div>
+    <h2>Attributes</h2>
+    <table class="props-table"><thead><tr><th>Attribute</th><th>Description</th></tr></thead><tbody>
+      <tr><td><code>placeholder</code></td><td>Placeholder text</td></tr>
+      <tr><td><code>value</code></td><td>Selected value</td></tr>
+      <tr><td><code>name</code></td><td>Form field name</td></tr>
+      <tr><td><code>disabled</code></td><td>Disable interaction</td></tr>
+    </tbody></table>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

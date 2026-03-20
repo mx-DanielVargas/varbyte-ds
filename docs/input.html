@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+
+    <h1>Input</h1>
+    <p class="subtitle">Text input field for forms.</p>
+
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/input.js"&gt;&lt;/script&gt;</pre></div>
+
+    <h2>Preview</h2>
+    <div class="preview">
+      <div style="display:flex;flex-direction:column;gap:1rem;width:100%;max-width:20rem">
+        <vb-input placeholder="Email"></vb-input>
+        <vb-input type="password" placeholder="Password"></vb-input>
+        <vb-input disabled placeholder="Disabled"></vb-input>
+      </div>
+    </div>
+    <div class="code-block"><pre>&lt;vb-input placeholder="Email"&gt;&lt;/vb-input&gt;
+&lt;vb-input type="password" placeholder="Password"&gt;&lt;/vb-input&gt;
+&lt;vb-input disabled placeholder="Disabled"&gt;&lt;/vb-input&gt;</pre></div>
+
+    <h2>Attributes</h2>
+    <table class="props-table">
+      <thead><tr><th>Attribute</th><th>Description</th></tr></thead>
+      <tbody>
+        <tr><td><code>type</code></td><td>Input type (text, password, email, etc.)</td></tr>
+        <tr><td><code>placeholder</code></td><td>Placeholder text</td></tr>
+        <tr><td><code>value</code></td><td>Current value</td></tr>
+        <tr><td><code>name</code></td><td>Form field name</td></tr>
+        <tr><td><code>disabled</code></td><td>Disable the input</td></tr>
+      </tbody>
+    </table>
+
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input Group — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Input Group</h1>
+    <p class="subtitle">Input with prefix and suffix addons.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/input-group.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <div style="width:100%;max-width:24rem;display:flex;flex-direction:column;gap:1rem">
+        <vb-input-group>
+          <vb-input-group-addon>https://</vb-input-group-addon>
+          <vb-input-group-input placeholder="example.com"></vb-input-group-input>
+        </vb-input-group>
+        <vb-input-group>
+          <vb-input-group-addon>@</vb-input-group-addon>
+          <vb-input-group-input placeholder="username"></vb-input-group-input>
+          <vb-input-group-addon align="end">.com</vb-input-group-addon>
+        </vb-input-group>
+      </div>
+    </div>
+    <div class="code-block"><pre>&lt;vb-input-group&gt;
+  &lt;vb-input-group-addon&gt;https://&lt;/vb-input-group-addon&gt;
+  &lt;vb-input-group-input placeholder="example.com"&gt;&lt;/vb-input-group-input&gt;
+&lt;/vb-input-group&gt;
+
+&lt;vb-input-group&gt;
+  &lt;vb-input-group-addon&gt;@&lt;/vb-input-group-addon&gt;
+  &lt;vb-input-group-input placeholder="username"&gt;&lt;/vb-input-group-input&gt;
+  &lt;vb-input-group-addon align="end"&gt;.com&lt;/vb-input-group-addon&gt;
+&lt;/vb-input-group&gt;</pre></div>
+    <h2>Elements</h2>
+    <table class="props-table"><thead><tr><th>Element</th><th>Description</th></tr></thead><tbody>
+      <tr><td><code>vb-input-group</code></td><td>Container</td></tr>
+      <tr><td><code>vb-input-group-addon</code></td><td>Prefix/suffix label. Use <code>align="end"</code> for suffix.</td></tr>
+      <tr><td><code>vb-input-group-input</code></td><td>The input field</td></tr>
+    </tbody></table>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

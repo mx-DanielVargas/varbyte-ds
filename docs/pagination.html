@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagination — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Pagination</h1>
+    <p class="subtitle">Navigate between pages of content.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/pagination.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <vb-pagination>
+        <vb-pagination-content>
+          <vb-pagination-prev href="#"></vb-pagination-prev>
+          <vb-pagination-item href="#">1</vb-pagination-item>
+          <vb-pagination-item href="#" active>2</vb-pagination-item>
+          <vb-pagination-item href="#">3</vb-pagination-item>
+          <vb-pagination-ellipsis></vb-pagination-ellipsis>
+          <vb-pagination-item href="#">10</vb-pagination-item>
+          <vb-pagination-next href="#"></vb-pagination-next>
+        </vb-pagination-content>
+      </vb-pagination>
+    </div>
+    <div class="code-block"><pre>&lt;vb-pagination&gt;
+  &lt;vb-pagination-content&gt;
+    &lt;vb-pagination-prev href="#"&gt;&lt;/vb-pagination-prev&gt;
+    &lt;vb-pagination-item href="#"&gt;1&lt;/vb-pagination-item&gt;
+    &lt;vb-pagination-item href="#" active&gt;2&lt;/vb-pagination-item&gt;
+    &lt;vb-pagination-item href="#"&gt;3&lt;/vb-pagination-item&gt;
+    &lt;vb-pagination-ellipsis&gt;&lt;/vb-pagination-ellipsis&gt;
+    &lt;vb-pagination-item href="#"&gt;10&lt;/vb-pagination-item&gt;
+    &lt;vb-pagination-next href="#"&gt;&lt;/vb-pagination-next&gt;
+  &lt;/vb-pagination-content&gt;
+&lt;/vb-pagination&gt;</pre></div>
+    <h2>Attributes</h2>
+    <table class="props-table"><thead><tr><th>Attribute</th><th>Description</th></tr></thead><tbody>
+      <tr><td><code>href</code></td><td>Link URL</td></tr>
+      <tr><td><code>active</code> (on item)</td><td>Highlight as current page</td></tr>
+    </tbody></table>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

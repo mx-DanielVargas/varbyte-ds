@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toggle — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Toggle</h1>
+    <p class="subtitle">A two-state button.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/toggle.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <div style="display:flex;gap:0.5rem">
+        <vb-toggle>B</vb-toggle>
+        <vb-toggle pressed>I</vb-toggle>
+        <vb-toggle disabled>U</vb-toggle>
+      </div>
+    </div>
+    <div class="code-block"><pre>&lt;vb-toggle&gt;B&lt;/vb-toggle&gt;
+&lt;vb-toggle pressed&gt;I&lt;/vb-toggle&gt;
+&lt;vb-toggle disabled&gt;U&lt;/vb-toggle&gt;</pre></div>
+    <h2>Attributes</h2>
+    <table class="props-table"><thead><tr><th>Attribute</th><th>Description</th></tr></thead><tbody>
+      <tr><td><code>pressed</code></td><td>Active/pressed state</td></tr>
+      <tr><td><code>disabled</code></td><td>Disable interaction</td></tr>
+    </tbody></table>
+    <h2>Events</h2>
+    <table class="props-table"><thead><tr><th>Event</th><th>Detail</th></tr></thead><tbody>
+      <tr><td><code>toggle</code></td><td><code>{ pressed: boolean }</code></td></tr>
+    </tbody></table>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

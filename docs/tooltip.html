@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tooltip — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Tooltip</h1>
+    <p class="subtitle">Show additional info on hover.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/tooltip.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <vb-tooltip>
+        <vb-tooltip-trigger>
+          <vb-button variant="outline">Hover me</vb-button>
+        </vb-tooltip-trigger>
+        <vb-tooltip-content>This is a tooltip</vb-tooltip-content>
+      </vb-tooltip>
+    </div>
+    <div class="code-block"><pre>&lt;vb-tooltip&gt;
+  &lt;vb-tooltip-trigger&gt;
+    &lt;vb-button variant="outline"&gt;Hover me&lt;/vb-button&gt;
+  &lt;/vb-tooltip-trigger&gt;
+  &lt;vb-tooltip-content&gt;This is a tooltip&lt;/vb-tooltip-content&gt;
+&lt;/vb-tooltip&gt;</pre></div>
+
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

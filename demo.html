@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>VarByte DS - Demo</title>
+        <style>
+            body {
+                font-family:
+                    system-ui,
+                    -apple-system,
+                    sans-serif;
+                max-width: 800px;
+                margin: 2rem auto;
+                padding: 0 1rem;
+                background: var(--vb-background);
+                color: var(--vb-foreground);
+                transition:
+                    background 200ms,
+                    color 200ms;
+            }
+            h2 {
+                margin-top: 2.5rem;
+                border-bottom: 1px solid var(--vb-border, #e5e5e5);
+                padding-bottom: 0.5rem;
+            }
+            section {
+                margin-bottom: 1rem;
+            }
+            .row {
+                display: flex;
+                gap: 0.5rem;
+                flex-wrap: wrap;
+                align-items: center;
+            }
+            .theme-toggle {
+                position: fixed;
+                top: 1rem;
+                right: 1rem;
+                z-index: 100;
+            }
+        </style>
+        <script type="module" src="./src/index.js"></script>
+    </head>
+    <body>
+        <div class="theme-toggle">
+            <vb-button variant="outline" size="sm" id="theme-toggle"
+                >🌓 Toggle Dark</vb-button
+            >
+        </div>
+
+        <h1>🐻 VarByte DS</h1>
+        <p>Port de Bearnie UI a Custom Elements nativos. Solo incluye el JS.</p>
+
+        <h2>Button</h2>
+        <section class="row">
+            <vb-button>Default</vb-button>
+            <vb-button variant="secondary">Secondary</vb-button>
+            <vb-button variant="destructive">Destructive</vb-button>
+            <vb-button variant="outline">Outline</vb-button>
+            <vb-button variant="ghost">Ghost</vb-button>
+            <vb-button variant="link">Link</vb-button>
+            <vb-button variant="success">Success</vb-button>
+            <vb-button variant="warning">Warning</vb-button>
+            <vb-button variant="info">Info</vb-button>
+        </section>
+        <section class="row">
+            <vb-button size="xs">XS</vb-button>
+            <vb-button size="sm">SM</vb-button>
+            <vb-button size="default">Default</vb-button>
+            <vb-button size="lg">LG</vb-button>
+            <vb-button size="xl">XL</vb-button>
+            <vb-button pill>Pill</vb-button>
+            <vb-button disabled>Disabled</vb-button>
+            <vb-button href="https://example.com">Link Button</vb-button>
+        </section>
+
+        <h2>Badge</h2>
+        <section class="row">
+            <vb-badge>Default</vb-badge>
+            <vb-badge variant="secondary">Secondary</vb-badge>
+            <vb-badge variant="destructive">Destructive</vb-badge>
+            <vb-badge variant="outline">Outline</vb-badge>
+            <vb-badge variant="success">Success</vb-badge>
+            <vb-badge variant="warning">Warning</vb-badge>
+            <vb-badge variant="info">Info</vb-badge>
+        </section>
+
+        <h2>Card</h2>
+        <section>
+            <vb-card>
+                <vb-card-header>
+                    <vb-card-title>Card Title</vb-card-title>
+                    <vb-card-description
+                        >Card description goes here.</vb-card-description
+                    >
+                </vb-card-header>
+                <vb-card-content>
+                    <p>
+                        This is the card content area. You can put anything
+                        here.
+                    </p>
+                </vb-card-content>
+                <vb-card-footer>
+                    <vb-button variant="outline" size="sm">Cancel</vb-button>
+                    <vb-button size="sm">Save</vb-button>
+                </vb-card-footer>
+            </vb-card>
+        </section>
+
+        <h2>Input</h2>
+        <section>
+            <vb-label>Email</vb-label>
+            <vb-input
+                type="email"
+                placeholder="you@example.com"
+                style="margin-top: 0.5rem"
+            ></vb-input>
+        </section>
+
+        <h2>Textarea</h2>
+        <section>
+            <vb-label>Message</vb-label>
+            <vb-textarea
+                placeholder="Write something..."
+                style="margin-top: 0.5rem"
+            ></vb-textarea>
+        </section>
+
+        <h2>Alert</h2>
+        <section>
+            <vb-alert variant="info">
+                <vb-alert-title>Heads up!</vb-alert-title>
+                <vb-alert-description
+                    >You can add components to your app using the
+                    CLI.</vb-alert-description
+                >
+            </vb-alert>
+        </section>
+        <section>
+            <vb-alert variant="destructive">
+                <vb-alert-title>Error</vb-alert-title>
+                <vb-alert-description
+                    >Something went wrong. Please try
+                    again.</vb-alert-description
+                >
+            </vb-alert>
+        </section>
+
+        <h2>Checkbox</h2>
+        <section>
+            <div style="display: flex; flex-direction: column; gap: 0.75rem">
+                <label style="display: flex; align-items: center; gap: 0.5rem">
+                    <vb-checkbox></vb-checkbox>
+                    <span>Accept terms and conditions</span>
+                </label>
+                <label style="display: flex; align-items: center; gap: 0.5rem">
+                    <vb-checkbox checked></vb-checkbox>
+                    <span>Send me marketing emails</span>
+                </label>
+                <label style="display: flex; align-items: center; gap: 0.5rem">
+                    <vb-checkbox disabled></vb-checkbox>
+                    <span>Disabled option</span>
+                </label>
+            </div>
+        </section>
+
+        <h2>Radio Group</h2>
+        <section>
+            <vb-radio-group name="plan" value="comfort">
+                <vb-radio-item value="economy">Economy</vb-radio-item>
+                <vb-radio-item value="comfort">Comfort</vb-radio-item>
+                <vb-radio-item value="business">Business</vb-radio-item>
+                <vb-radio-item value="first" disabled
+                    >First Class (sold out)</vb-radio-item
+                >
+            </vb-radio-group>
+        </section>
+        <section>
+            <vb-label>Horizontal</vb-label>
+            <vb-radio-group
+                name="size"
+                value="md"
+                orientation="horizontal"
+                style="margin-top: 0.5rem"
+            >
+                <vb-radio-item value="sm">Small</vb-radio-item>
+                <vb-radio-item value="md">Medium</vb-radio-item>
+                <vb-radio-item value="lg">Large</vb-radio-item>
+            </vb-radio-group>
+        </section>
+
+        <h2>Select</h2>
+        <section>
+            <vb-label>Country</vb-label>
+            <vb-select
+                placeholder="Select a country"
+                style="margin-top: 0.5rem"
+            >
+                <option value="mx">Mexico</option>
+                <option value="us">United States</option>
+                <option value="ca">Canada</option>
+                <option value="es">Spain</option>
+            </vb-select>
+        </section>
+
+        <h2>Slider</h2>
+        <section>
+            <vb-label>Volume</vb-label>
+            <vb-slider value="40" style="margin-top: 0.5rem"></vb-slider>
+        </section>
+        <section>
+            <vb-label>Price range (step 10)</vb-label>
+            <vb-slider
+                value="50"
+                min="0"
+                max="200"
+                step="10"
+                style="margin-top: 0.5rem"
+            ></vb-slider>
+        </section>
+
+        <h2>Input Group</h2>
+        <section>
+            <vb-label>Website</vb-label>
+            <vb-input-group style="margin-top: 0.5rem">
+                <vb-input-group-addon>https://</vb-input-group-addon>
+                <vb-input-group-input
+                    placeholder="example.com"
+                ></vb-input-group-input>
+            </vb-input-group>
+        </section>
+        <section>
+            <vb-label>Email</vb-label>
+            <vb-input-group style="margin-top: 0.5rem">
+                <vb-input-group-addon>@</vb-input-group-addon>
+                <vb-input-group-input
+                    placeholder="username"
+                ></vb-input-group-input>
+                <vb-input-group-addon align="end">.com</vb-input-group-addon>
+            </vb-input-group>
+        </section>
+
+        <h2>Accordion</h2>
+        <section>
+            <vb-accordion type="single">
+                <vb-accordion-item>
+                    <vb-accordion-trigger
+                        >Is it accessible?</vb-accordion-trigger
+                    >
+                    <vb-accordion-content
+                        >Yes. It adheres to the WAI-ARIA design
+                        pattern.</vb-accordion-content
+                    >
+                </vb-accordion-item>
+                <vb-accordion-item>
+                    <vb-accordion-trigger>Is it styled?</vb-accordion-trigger>
+                    <vb-accordion-content
+                        >Yes. It comes with default styles that match the
+                        Bearnie design system.</vb-accordion-content
+                    >
+                </vb-accordion-item>
+                <vb-accordion-item>
+                    <vb-accordion-trigger default-open
+                        >Is it animated?</vb-accordion-trigger
+                    >
+                    <vb-accordion-content
+                        >Yes. It uses CSS transitions for smooth open/close
+                        animations.</vb-accordion-content
+                    >
+                </vb-accordion-item>
+            </vb-accordion>
+        </section>
+
+        <h2>Tabs</h2>
+        <section>
+            <vb-tabs value="account">
+                <vb-tabs-list>
+                    <vb-tabs-trigger value="account">Account</vb-tabs-trigger>
+                    <vb-tabs-trigger value="password">Password</vb-tabs-trigger>
+                    <vb-tabs-trigger value="settings">Settings</vb-tabs-trigger>
+                </vb-tabs-list>
+                <vb-tabs-content value="account">
+                    <vb-card>
+                        <vb-card-header>
+                            <vb-card-title>Account</vb-card-title>
+                            <vb-card-description
+                                >Make changes to your account
+                                here.</vb-card-description
+                            >
+                        </vb-card-header>
+                        <vb-card-content>
+                            <vb-label>Name</vb-label>
+                            <vb-input
+                                placeholder="Your name"
+                                style="margin-top: 0.5rem"
+                            ></vb-input>
+                        </vb-card-content>
+                    </vb-card>
+                </vb-tabs-content>
+                <vb-tabs-content value="password">
+                    <vb-card>
+                        <vb-card-header>
+                            <vb-card-title>Password</vb-card-title>
+                            <vb-card-description
+                                >Change your password here.</vb-card-description
+                            >
+                        </vb-card-header>
+                        <vb-card-content>
+                            <vb-label>Current password</vb-label>
+                            <vb-input
+                                type="password"
+                                placeholder="••••••••"
+                                style="margin-top: 0.5rem"
+                            ></vb-input>
+                        </vb-card-content>
+                    </vb-card>
+                </vb-tabs-content>
+                <vb-tabs-content value="settings">
+                    <vb-card>
+                        <vb-card-header>
+                            <vb-card-title>Settings</vb-card-title>
+                            <vb-card-description
+                                >Manage your preferences.</vb-card-description
+                            >
+                        </vb-card-header>
+                        <vb-card-content>
+                            <div
+                                style="
+                                    display: flex;
+                                    align-items: center;
+                                    gap: 0.75rem;
+                                "
+                            >
+                                <vb-label>Dark mode</vb-label>
+                                <vb-switch></vb-switch>
+                            </div>
+                        </vb-card-content>
+                    </vb-card>
+                </vb-tabs-content>
+            </vb-tabs>
+        </section>
+
+        <h2>Dialog</h2>
+        <section>
+            <vb-dialog>
+                <vb-dialog-trigger>
+                    <vb-button variant="outline">Open Dialog</vb-button>
+                </vb-dialog-trigger>
+                <vb-dialog-content>
+                    <vb-dialog-header>
+                        <vb-dialog-title>Edit Profile</vb-dialog-title>
+                        <vb-dialog-description
+                            >Make changes to your profile here. Click save when
+                            you're done.</vb-dialog-description
+                        >
+                    </vb-dialog-header>
+                    <vb-label>Name</vb-label>
+                    <vb-input placeholder="Your name"></vb-input>
+                    <vb-dialog-footer>
+                        <vb-dialog-close
+                            ><vb-button variant="outline"
+                                >Cancel</vb-button
+                            ></vb-dialog-close
+                        >
+                        <vb-dialog-close
+                            ><vb-button
+                                >Save changes</vb-button
+                            ></vb-dialog-close
+                        >
+                    </vb-dialog-footer>
+                </vb-dialog-content>
+            </vb-dialog>
+        </section>
+
+        <h2>Switch</h2>
+        <section class="row">
+            <vb-label>Airplane Mode</vb-label>
+            <vb-switch></vb-switch>
+            <vb-label>Enabled by default</vb-label>
+            <vb-switch checked></vb-switch>
+            <vb-label>Disabled</vb-label>
+            <vb-switch disabled></vb-switch>
+        </section>
+
+        <h2>Tooltip</h2>
+        <section class="row">
+            <vb-tooltip>
+                <vb-tooltip-trigger>
+                    <vb-button variant="outline">Hover me</vb-button>
+                </vb-tooltip-trigger>
+                <vb-tooltip-content side="top"
+                    >This is a tooltip</vb-tooltip-content
+                >
+            </vb-tooltip>
+            <vb-tooltip>
+                <vb-tooltip-trigger>
+                    <vb-button variant="outline">Bottom</vb-button>
+                </vb-tooltip-trigger>
+                <vb-tooltip-content side="bottom"
+                    >Bottom tooltip</vb-tooltip-content
+                >
+            </vb-tooltip>
+        </section>
+
+        <h2>Progress</h2>
+        <section>
+            <vb-progress value="33"></vb-progress>
+            <br />
+            <vb-progress value="66"></vb-progress>
+            <br />
+            <vb-progress value="100"></vb-progress>
+        </section>
+
+        <h2>Separator</h2>
+        <section>
+            <p>Content above</p>
+            <vb-separator></vb-separator>
+            <p>Content below</p>
+            <div
+                style="
+                    display: flex;
+                    align-items: center;
+                    height: 2rem;
+                    gap: 1rem;
+                "
+            >
+                <span>Left</span>
+                <vb-separator orientation="vertical"></vb-separator>
+                <span>Right</span>
+            </div>
+        </section>
+
+        <h2>Skeleton</h2>
+        <section class="row">
+            <vb-skeleton
+                style="width: 3rem; height: 3rem; border-radius: 9999px"
+            ></vb-skeleton>
+            <div>
+                <vb-skeleton
+                    style="width: 12rem; height: 1rem; margin-bottom: 0.5rem"
+                ></vb-skeleton>
+                <vb-skeleton style="width: 8rem; height: 1rem"></vb-skeleton>
+            </div>
+        </section>
+
+        <h2>Avatar</h2>
+        <section class="row">
+            <vb-avatar>
+                <vb-avatar-image
+                    src="https://i.pravatar.cc/80?img=1"
+                    alt="User"
+                ></vb-avatar-image>
+                <vb-avatar-fallback>JD</vb-avatar-fallback>
+            </vb-avatar>
+            <vb-avatar>
+                <vb-avatar-image
+                    src="https://broken.link/nope.jpg"
+                    alt="User"
+                ></vb-avatar-image>
+                <vb-avatar-fallback>AB</vb-avatar-fallback>
+            </vb-avatar>
+            <vb-avatar size="lg">
+                <vb-avatar-image
+                    src="https://i.pravatar.cc/80?img=5"
+                    alt="User"
+                ></vb-avatar-image>
+                <vb-avatar-fallback>LG</vb-avatar-fallback>
+            </vb-avatar>
+        </section>
+
+        <h2>Breadcrumb</h2>
+        <section>
+            <vb-breadcrumb>
+                <vb-breadcrumb-list>
+                    <vb-breadcrumb-item
+                        ><vb-breadcrumb-link href="#"
+                            >Home</vb-breadcrumb-link
+                        ></vb-breadcrumb-item
+                    >
+                    <vb-breadcrumb-separator></vb-breadcrumb-separator>
+                    <vb-breadcrumb-item
+                        ><vb-breadcrumb-link href="#"
+                            >Components</vb-breadcrumb-link
+                        ></vb-breadcrumb-item
+                    >
+                    <vb-breadcrumb-separator></vb-breadcrumb-separator>
+                    <vb-breadcrumb-item
+                        ><vb-breadcrumb-page
+                            >Breadcrumb</vb-breadcrumb-page
+                        ></vb-breadcrumb-item
+                    >
+                </vb-breadcrumb-list>
+            </vb-breadcrumb>
+        </section>
+
+        <h2>Kbd</h2>
+        <section class="row">
+            <span>Press <vb-kbd>⌘</vb-kbd> + <vb-kbd>K</vb-kbd> to search</span>
+        </section>
+
+        <h2>Spinner</h2>
+        <section class="row">
+            <vb-spinner size="sm"></vb-spinner>
+            <vb-spinner></vb-spinner>
+            <vb-spinner size="lg"></vb-spinner>
+        </section>
+
+        <h2>Toggle</h2>
+        <section class="row">
+            <vb-toggle>B</vb-toggle>
+            <vb-toggle pressed>I</vb-toggle>
+            <vb-toggle disabled>U</vb-toggle>
+        </section>
+
+        <h2>Dropdown Menu</h2>
+        <section>
+            <vb-dropdown-menu>
+                <vb-dropdown-trigger>
+                    <vb-button variant="outline">Open Menu</vb-button>
+                </vb-dropdown-trigger>
+                <vb-dropdown-content>
+                    <vb-dropdown-label>My Account</vb-dropdown-label>
+                    <vb-dropdown-separator></vb-dropdown-separator>
+                    <vb-dropdown-item>Profile</vb-dropdown-item>
+                    <vb-dropdown-item>Settings</vb-dropdown-item>
+                    <vb-dropdown-separator></vb-dropdown-separator>
+                    <vb-dropdown-item destructive>Log out</vb-dropdown-item>
+                </vb-dropdown-content>
+            </vb-dropdown-menu>
+        </section>
+
+        <h2>Sheet</h2>
+        <section>
+            <vb-sheet>
+                <vb-sheet-trigger>
+                    <vb-button variant="outline">Open Sheet</vb-button>
+                </vb-sheet-trigger>
+                <vb-sheet-content side="right">
+                    <vb-sheet-header>
+                        <vb-sheet-title>Edit Profile</vb-sheet-title>
+                        <vb-sheet-description
+                            >Make changes to your profile
+                            here.</vb-sheet-description
+                        >
+                    </vb-sheet-header>
+                    <div
+                        style="
+                            display: flex;
+                            flex-direction: column;
+                            gap: 1rem;
+                            margin-top: 1rem;
+                        "
+                    >
+                        <vb-label>Name</vb-label>
+                        <vb-input placeholder="Your name"></vb-input>
+                        <vb-label>Email</vb-label>
+                        <vb-input
+                            type="email"
+                            placeholder="email@example.com"
+                        ></vb-input>
+                    </div>
+                    <vb-sheet-footer>
+                        <vb-button>Save changes</vb-button>
+                    </vb-sheet-footer>
+                </vb-sheet-content>
+            </vb-sheet>
+        </section>
+
+        <h2>Pagination</h2>
+        <section>
+            <vb-pagination>
+                <vb-pagination-content>
+                    <vb-pagination-prev href="#"></vb-pagination-prev>
+                    <vb-pagination-item href="#">1</vb-pagination-item>
+                    <vb-pagination-item href="#" active>2</vb-pagination-item>
+                    <vb-pagination-item href="#">3</vb-pagination-item>
+                    <vb-pagination-ellipsis></vb-pagination-ellipsis>
+                    <vb-pagination-item href="#">10</vb-pagination-item>
+                    <vb-pagination-next href="#"></vb-pagination-next>
+                </vb-pagination-content>
+            </vb-pagination>
+        </section>
+
+        <h2>Table</h2>
+        <section>
+            <vb-table>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Status</th>
+                            <th>Role</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Alice</td>
+                            <td><vb-badge>Active</vb-badge></td>
+                            <td>Admin</td>
+                        </tr>
+                        <tr>
+                            <td>Bob</td>
+                            <td>
+                                <vb-badge variant="secondary"
+                                    >Inactive</vb-badge
+                                >
+                            </td>
+                            <td>User</td>
+                        </tr>
+                        <tr>
+                            <td>Carol</td>
+                            <td>
+                                <vb-badge variant="outline">Pending</vb-badge>
+                            </td>
+                            <td>Editor</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </vb-table>
+        </section>
+
+        <h2>Toast</h2>
+        <section class="row">
+            <vb-button onclick="toast.success('Changes saved successfully')"
+                >Success Toast</vb-button
+            >
+            <vb-button
+                variant="destructive"
+                onclick="
+                    toast.error({
+                        title: 'Error',
+                        description: 'Something went wrong',
+                    })
+                "
+                >Error Toast</vb-button
+            >
+            <vb-button
+                variant="outline"
+                onclick="toast.info('Here is some info')"
+                >Info Toast</vb-button
+            >
+        </section>
+        <vb-toaster></vb-toaster>
+    </body>
+    <script type="module">
+        document
+            .getElementById("theme-toggle")
+            .addEventListener("click", () => {
+                document.documentElement.classList.toggle("dark");
+            });
+    </script>
+</html>

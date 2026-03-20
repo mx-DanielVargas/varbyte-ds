@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spinner — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Spinner</h1>
+    <p class="subtitle">Loading indicator.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/spinner.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <div style="display:flex;gap:1.5rem;align-items:center">
+        <vb-spinner size="sm"></vb-spinner>
+        <vb-spinner></vb-spinner>
+        <vb-spinner size="lg"></vb-spinner>
+      </div>
+    </div>
+    <div class="code-block"><pre>&lt;vb-spinner size="sm"&gt;&lt;/vb-spinner&gt;
+&lt;vb-spinner&gt;&lt;/vb-spinner&gt;
+&lt;vb-spinner size="lg"&gt;&lt;/vb-spinner&gt;</pre></div>
+    <h2>Attributes</h2>
+    <table class="props-table"><thead><tr><th>Attribute</th><th>Values</th></tr></thead><tbody>
+      <tr><td><code>size</code></td><td><code>sm</code> | <code>default</code> | <code>lg</code></td></tr>
+    </tbody></table>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alert — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Alert</h1>
+    <p class="subtitle">Display important messages.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/alert.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <div style="width:100%;max-width:28rem;display:flex;flex-direction:column;gap:1rem">
+        <vb-alert>
+          <vb-alert-title>Heads up!</vb-alert-title>
+          <vb-alert-description>You can add components to your app using VarByte DS.</vb-alert-description>
+        </vb-alert>
+        <vb-alert variant="destructive">
+          <vb-alert-title>Error</vb-alert-title>
+          <vb-alert-description>Something went wrong. Please try again.</vb-alert-description>
+        </vb-alert>
+      </div>
+    </div>
+    <div class="code-block"><pre>&lt;vb-alert&gt;
+  &lt;vb-alert-title&gt;Heads up!&lt;/vb-alert-title&gt;
+  &lt;vb-alert-description&gt;You can add components.&lt;/vb-alert-description&gt;
+&lt;/vb-alert&gt;
+
+&lt;vb-alert variant="destructive"&gt;
+  &lt;vb-alert-title&gt;Error&lt;/vb-alert-title&gt;
+  &lt;vb-alert-description&gt;Something went wrong.&lt;/vb-alert-description&gt;
+&lt;/vb-alert&gt;</pre></div>
+    <h2>Attributes</h2>
+    <table class="props-table"><thead><tr><th>Attribute</th><th>Values</th></tr></thead><tbody>
+      <tr><td><code>variant</code></td><td><code>default</code> | <code>destructive</code></td></tr>
+    </tbody></table>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

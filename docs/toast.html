@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toast — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Toast</h1>
+    <p class="subtitle">Temporary notification messages.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/toast.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+        <vb-button onclick="toast.success('Saved successfully!')">Success</vb-button>
+        <vb-button variant="destructive" onclick="toast.error({title:'Error',description:'Something went wrong'})">Error</vb-button>
+        <vb-button variant="outline" onclick="toast.warning('Be careful!')">Warning</vb-button>
+        <vb-button variant="secondary" onclick="toast.info('Here is some info')">Info</vb-button>
+        <vb-button variant="ghost" onclick="toast('Hello world')">Default</vb-button>
+      </div>
+      <vb-toaster></vb-toaster>
+    </div>
+    <div class="code-block"><pre>&lt;!-- Place once in your page --&gt;
+&lt;vb-toaster position="bottom-right"&gt;&lt;/vb-toaster&gt;
+
+&lt;!-- Call from JavaScript --&gt;
+&lt;script&gt;
+  toast('Hello!');
+  toast.success('Saved!');
+  toast.error({ title: 'Error', description: 'Failed' });
+  toast.warning('Be careful');
+  toast.info('FYI');
+&lt;/script&gt;</pre></div>
+    <h2>Attributes</h2>
+    <table class="props-table"><thead><tr><th>Attribute</th><th>Values</th><th>On</th></tr></thead><tbody>
+      <tr><td><code>position</code></td><td><code>top-left</code> <code>top-center</code> <code>top-right</code> <code>bottom-left</code> <code>bottom-center</code> <code>bottom-right</code></td><td><code>vb-toaster</code></td></tr>
+    </tbody></table>
+    <h2>JavaScript API</h2>
+    <table class="props-table"><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody>
+      <tr><td><code>toast(message)</code></td><td>Show default toast</td></tr>
+      <tr><td><code>toast({ title, description, type, duration })</code></td><td>Show with options</td></tr>
+      <tr><td><code>toast.success(msg)</code></td><td>Green success toast</td></tr>
+      <tr><td><code>toast.error(msg)</code></td><td>Red error toast</td></tr>
+      <tr><td><code>toast.warning(msg)</code></td><td>Yellow warning toast</td></tr>
+      <tr><td><code>toast.info(msg)</code></td><td>Blue info toast</td></tr>
+    </tbody></table>
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

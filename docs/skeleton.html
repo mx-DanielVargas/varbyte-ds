@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skeleton — VarByte DS</title>
+  <link rel="stylesheet" href="docs.css">
+  <script type="module" src="../src/index.js"></script>
+</head>
+<body>
+<div class="layout">
+  <div class="main">
+    <div class="top-actions"><vb-button variant="outline" size="icon" id="theme-toggle">◑</vb-button></div>
+    <h1>Skeleton</h1>
+    <p class="subtitle">Placeholder loading state.</p>
+    <h2>Import</h2>
+    <div class="code-block"><pre>&lt;script type="module" src="./src/components/skeleton.js"&gt;&lt;/script&gt;</pre></div>
+    <h2>Preview</h2>
+    <div class="preview preview-col">
+      <div style="display:flex;gap:1rem;align-items:center">
+        <vb-skeleton style="width:3rem;height:3rem;border-radius:9999px"></vb-skeleton>
+        <div>
+          <vb-skeleton style="width:12rem;height:1rem;margin-bottom:0.5rem"></vb-skeleton>
+          <vb-skeleton style="width:8rem;height:1rem"></vb-skeleton>
+        </div>
+      </div>
+    </div>
+    <div class="code-block"><pre>&lt;vb-skeleton style="width:12rem;height:1rem"&gt;&lt;/vb-skeleton&gt;
+&lt;vb-skeleton style="width:3rem;height:3rem;border-radius:9999px"&gt;&lt;/vb-skeleton&gt;</pre></div>
+
+  </div>
+</div>
+<script src="sidebar.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>
