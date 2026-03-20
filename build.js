@@ -3,31 +3,38 @@ import { readdirSync } from 'fs';
 
 const components = readdirSync('src/components').filter(f => f.endsWith('.js')).map(f => `src/components/${f}`);
 
-// Bundle completo — un solo archivo con todo
-await esbuild.build({
-  entryPoints: ['src/index.js'],
-  bundle: true,
-  minify: true,
-  format: 'esm',
-  outfile: 'dist/varbyte-ds.min.js',
-});
+// Plugin: minify CSS inside template literals
+const minifyTemplateCSS = {
+  name: 'minify-template-css',
+  setup(build) {
+    build.onLoad({ filter: /\.js$/ }, async (args) => {
+      const { readFile } = await import('fs/promises');
+      let code = await readFile(args.path, 'utf8');
+      // Collapse whitespace in template literals (backtick strings)
+      code = code.replace(/`([^`]+)`/g, (_, content) => {
+        // Only minify if it looks like CSS (has { and })
+        if (!content.includes('{')) return '`' + content + '`';
+        const min = content
+          .replace(/\/\*[^*]*\*\//g, '')     // remove CSS comments
+          .replace(/\s*\n\s*/g, '')           // remove newlines + surrounding space
+          .replace(/\s{2,}/g, ' ')            // collapse multiple spaces
+          .replace(/\s*([{}:;,>~+])\s*/g, '$1') // remove space around CSS tokens
+          .replace(/;}/g, '}');               // remove last semicolon before }
+        return '`' + min + '`';
+      });
+      return { contents: code, loader: 'js' };
+    });
+  }
+};
 
-// Componentes individuales — tree-shakeable
-await esbuild.build({
-  entryPoints: components,
-  bundle: true,
-  minify: true,
-  format: 'esm',
-  outdir: 'dist/components',
-});
+const shared = { bundle: true, minify: true, format: 'esm', plugins: [minifyTemplateCSS] };
 
-// Theme solo
-await esbuild.build({
-  entryPoints: ['src/theme.js'],
-  bundle: true,
-  minify: true,
-  format: 'esm',
-  outfile: 'dist/theme.min.js',
-});
+await Promise.all([
+  esbuild.build({ ...shared, entryPoints: ['src/index.js'], outfile: 'dist/varbyte-ds.min.js' }),
+  esbuild.build({ ...shared, entryPoints: components, outdir: 'dist/components' }),
+  esbuild.build({ ...shared, entryPoints: ['src/theme.js'], outfile: 'dist/theme.min.js' }),
+]);
 
-console.log('✓ dist/ built');
+const { statSync } = await import('fs');
+const size = statSync('dist/varbyte-ds.min.js').size;
+console.log(`✓ dist/varbyte-ds.min.js — ${(size / 1024).toFixed(1)} kB`);
